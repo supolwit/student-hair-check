@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Student Hair Check</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<h1>Student Hair Check System</h1>
+
+<div class="form-container">
+    <label>Student ID</label>
+    <input id="sid" type="text" placeholder="กรอกรหัสนักเรียน" />
+
+    <label>Status</label>
+    <select id="status">
+        <option value="ผ่าน">ผ่าน</option>
+        <option value="ไม่ผ่าน">ไม่ผ่าน</option>
+    </select>
+
+    <button onclick="submitData()">บันทึกข้อมูล</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
